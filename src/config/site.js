@@ -42,7 +42,7 @@ export const SITE = {
   linkedin: "https://www.linkedin.com/company/magtech-rcm-solutions/",
   twitter: "",
   google: "",
-  instagram: "",
+  instagram: " https://www.instagram.com/magtechrcm?evlk=MXR2dnJ0MmE4MXlh&utm_source=ig_contact_invite",
 },
   cta: { label: "Talk to An Expert", href: "/schedule-a-demo" },
   footer: { contactTitle: "Get In Touch" },
